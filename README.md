@@ -1,0 +1,2 @@
+# MexicoScouts
+Furigana testt
